@@ -1,5 +1,3 @@
-# Welcome to the **lastfm-curretly-playing-obs** wiki!
-
 This program can be used with OBS to show, with minimal delay, what song is currently playing on stream
 
 ## Support
