@@ -10,8 +10,8 @@ This program can be used with OBS to show, with minimal delay, what song is curr
 | YouTube Music | ❔ | un-tested |
 | SoundCloud | ❔ | un-tested |
 
-I overall recommend `Tidal` if you're choosing to stream as the music is higher quality and you directly support the artists
-additionally, Tidal talks to last.fm directly (built in to the service) as opposed to last.fm asking Spotify every 10 seconds
+***I overall recommend `Tidal` if you're choosing to stream as the music is higher quality and you directly support the artists
+additionally, Tidal talks to last.fm directly (built in to the service) as opposed to last.fm asking Spotify every 10 seconds***
 
 If you can help me test this, please let me know and I'd be happy to change this table
 
