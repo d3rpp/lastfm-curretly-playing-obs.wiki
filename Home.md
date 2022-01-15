@@ -5,13 +5,10 @@ This program can be used with OBS to show, with minimal delay, what song is curr
 | Name | Status | Note |
 | :---: | :---: | --- |
 | Tidal | ✅ | with ~1 second of delay |
-| Spotify | ❔ | It has been observed that the Spotify API is shite and crashes every 5 seconds, making it unreliable |
+| Spotify | ✅ | Spotify has a tendency to break on the occasion, but otherwise functions without issue with minimal delay |
 | Apple Music | ❔ | I haven't been able to get this working, Apple is very protective of this stuff |
 | YouTube Music | ❔ | un-tested |
 | SoundCloud | ❔ | un-tested |
-
-***I overall recommend `Tidal` if you're choosing to stream as the music is higher quality and you directly support the artists
-additionally, Tidal talks to last.fm directly (built in to the service) as opposed to last.fm asking Spotify every 10 seconds***
 
 If you can help me test this, please let me know and I'd be happy to change this table
 
