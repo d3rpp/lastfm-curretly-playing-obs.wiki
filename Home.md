@@ -28,4 +28,4 @@ where `**YOUR LAST.FM USERNAME**` is the last.fm username of what you'd like to 
 
 ## Issues?
 
-If you have any issues, feel free to contact me at [bug@d3rpp.dev](mailto:bug@d3rpp.dev?subject=Issue%20with%20Scrobbler) or on discord at d3rpp#4608
+If you have any issues, feel free to contact me at [info@d3rpp.dev](mailto:info@d3rpp.dev?subject=Issue%20with%20Scrobbler) or on discord at d3rpp#4608
