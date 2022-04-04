@@ -16,14 +16,20 @@ If you can help me test this, please let me know and I'd be happy to change this
 To install, download the latest release of the software, and place it somewhere where OBS can access it. In OBS, add a browser source and set the width to the width of the whole screen, and the height to 300px. the software will change its width to suit the name it needs to show.
 
 Once this is done, create a `constants.js` which we will use to store config, it should look like this
+
 ```js
 window.config = {
 	/** @type string */
 	user: '**YOUR LAST.FM USERNAME**',
 	/** @type string */
 	api_key: '**LAST.FM API KEY**',
+	/** @type boolean */
+	blur_album_art: true
+	/** @type boolean */
+	disappear_on_not_playing: true
 };
 ```
+
 where `**YOUR LAST.FM USERNAME**` is the last.fm username of what you'd like to track and `**LAST.FM API KEY**` is the last.fm api key that you would like to use, if you do not have one, you can make one [here](https://www.last.fm/api/account/create).
 
 ## Issues?
