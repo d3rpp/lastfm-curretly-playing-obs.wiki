@@ -6,7 +6,7 @@ This program can be used with OBS to show, with minimal delay, what song is curr
 | :---: | :---: | --- |
 | Tidal | ✅ | with ~1 second of delay |
 | Spotify | ✅ | Spotify has a tendency to break on the occasion, but otherwise functions without issue with minimal delay |
-| Apple Music | ❔ | I haven't been able to get this working, Apple is very protective of this stuff |
+| Apple Music | ❔ | I haven't been able to get this working, Apple is very protective of this stuff, does work if you're using [Cider](https://cider.sh) as it has its own last.fm integration |
 | YouTube Music | ❔ | un-tested |
 | SoundCloud | ❔ | un-tested |
 
